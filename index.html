@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Srishti Thukran</title>
+  <meta name="description" content="Portfolio of Srishti Thukran, a student developer learning Python, Git and AI agent concepts.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO: menu, ASCII banner, introduction -->
+  <header class="hero">
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#about">Skills and education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- script.js draws the ASCII art inside this <pre>.
+           <pre> keeps every space, which ASCII art needs. -->
+      <div class="banner-box">
+        <pre id="banner" role="img" aria-label="ASCII art banner"></pre>
+      </div>
+
+      <div class="intro">
+        <div>
+          <h1>Srishti Thukran</h1>
+          <p>Student developer learning Python, Git and AI agent concepts through hands-on projects, with work documented and shared through GitHub pull requests.</p>
+          <a class="button" href="#projects">View projects</a>
+        </div>
+        <div class="try">
+          <label for="banner-input">Enter your text:</label>
+          <input id="banner-input" value="Srishti" maxlength="12" autocomplete="off" spellcheck="false">
+          <p>Type here to redraw the banner. It is a JavaScript version of my Python ASCII project.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PROJECTS: one <article> per project -->
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+
+        <article class="project">
+          <div>
+            <h3>Microsoft AI Agents for Beginners, class fork</h3>
+            <p class="meta">December 2026<br>Python, Git, Markdown</p>
+            <a href="https://github.com/nst-org/microsoft-ai-agents-for-beginners/pull/42">Pull request, open for review</a>
+          </div>
+          <div>
+            <ul>
+              <li>Traced a Python script crash to a missing output folder and proposed a fix.</li>
+              <li>Added an explanation of how MCP hosts, clients and servers work together to a lesson.</li>
+              <li>Verified a documentation claim against the C# source code using grep.</li>
+            </ul>
+            <div class="demo">
+              <div class="mcp">
+                <div class="box"><strong>Host</strong><span>The AI app a person uses</span>
+                  <div class="box"><strong>Client</strong><span>Lives in the host, talks to one server</span></div>
+                </div>
+                <div class="link" aria-label="connects to">⇄</div>
+                <div class="box"><strong>Server</strong><span>Offers tools and data</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Text-to-ASCII Image Generator</h3>
+            <p class="meta">November 2026<br>Python, pyfiglet, Pillow</p>
+            <a href="https://github.com/srishti-thukran/WORKSHEET-13B">View code</a>
+          </div>
+          <div>
+            <ul>
+              <li>Built a Python program that turns typed text into ASCII art and saves it as a PNG image.</li>
+              <li>Wrote a README covering setup, usage, output and known limitations.</li>
+            </ul>
+            <div class="demo">
+<pre>text = input("Enter your text: ")
+ascii_art = pyfiglet.figlet_format(text)
+
+img = Image.new("RGB", (800, 300), "lavender")
+draw = ImageDraw.Draw(img)
+font = ImageFont.load_default()
+draw.multiline_text((20, 20), ascii_art, fill="black", font=font)</pre>
+              <p class="note">The main lines of the Python program, from my repository.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Digital Detective</h3>
+            <p class="meta">November 2026<br>Python, Git, Terminal</p>
+            <a href="https://github.com/srishti-thukran/digital-detective-8401">View code</a>
+          </div>
+          <div>
+            <ul>
+              <li>Completed nine modules on the terminal, operating systems, Git and networking.</li>
+              <li>Wrote a Python converter that changes decimal numbers to binary and hexadecimal.</li>
+              <li>Used a separate branch and a pull request to update the project documentation.</li>
+            </ul>
+            <div class="demo converter">
+              <label for="number-input">Enter a number:</label>
+              <input id="number-input" value="2026" inputmode="numeric" autocomplete="off">
+              <dl aria-live="polite">
+                <dt>Binary</dt><dd id="binary"></dd>
+                <dt>Hexadecimal</dt><dd id="hex"></dd>
+              </dl>
+              <p class="note" id="number-help">0b means binary and 0x means hexadecimal, the same way Python prints them.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS AND EDUCATION -->
+    <section id="about" class="about">
+      <div class="wrap">
+        <div>
+          <h2>Skills</h2>
+          <dl>
+            <dt>Programming</dt><dd>Python (pyfiglet, Pillow)</dd>
+            <dt>Tools</dt><dd>Git, GitHub, branches and pull requests, macOS Terminal, Markdown</dd>
+            <dt>Fundamentals</dt><dd>Number systems and text encoding, operating systems, networking</dd>
+          </dl>
+        </div>
+        <div>
+          <h2>Education</h2>
+          <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+          <p>Newton School of Technology<br>2026 to 2030<br>USN: 2392608401<br>Batch: A2</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <dl>
+          <dt>Email</dt><dd><a href="mailto:srishtithukran@gmail.com">srishtithukran@gmail.com</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+918295332808">8295332808</a></dd>
+          <dt>Location</dt><dd>Gurgaon</dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/srishti-thukran">github.com/srishti-thukran</a></dd>
+          <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/srishti-yadav-49a0ba2a8/">LinkedIn profile</a></dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- letters.js must load first, because script.js uses its LETTERS data -->
+  <script src="letters.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
