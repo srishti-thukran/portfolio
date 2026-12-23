@@ -1,4 +1,4 @@
-:root { --bg:#e9e4fb; --panel:#f6f3ff; --ink:#1d1833; --mute:#5b5478; --line:#c5bce8; --accent:#5533c4; }
+:root { --bg:#ffe4ec; --panel:#fff3f7; --ink:#1d1833; --mute:#5b5478; --line:#f0bfd0; --accent:#5533c4; }
 * { box-sizing:border-box; margin:0; }
 html { scroll-behavior:smooth; }
 body { background:var(--bg); color:var(--ink); font:17px/1.6 "Schibsted Grotesk", sans-serif; }
@@ -33,8 +33,10 @@ dd { overflow-wrap:anywhere; }
 .about .wrap { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
 .contact dl { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:8px 24px; }
 .contact dt { margin:0; }
+.resume .wrap { display:grid; grid-template-columns:1fr 2fr; gap:32px; align-items:start; }
+.resume img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
 @media (max-width:720px) {
-  .intro, .project, .about .wrap, .mcp { grid-template-columns:1fr; }
+  .intro, .project, .about .wrap, .resume .wrap, .mcp { grid-template-columns:1fr; }
   .link { text-align:center; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
